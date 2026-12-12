@@ -12,11 +12,11 @@ I work from the problem outward, taking responsibility for the product decisions
 
 #### [ARCANUM](https://github.com/bunnyyxtan/ARCANUM)
 
-Policy-governed smart wallets for AI agents with contract-enforced controls and public operator surfaces
+Governed, non-custodial USDC wallets for AI agents on Arc Mainnet. Onchain spending limits, approvals and freeze.
 
-`Arc Testnet` `Solidity` `TypeScript`
+`Arc Mainnet` `Solidity` `TypeScript`
 
-[Live system](https://thearcanum.in)
+[Live system](https://thearcanum.in) · [Docs](https://docs.thearcanum.in)
 
 </td>
 <td width="50%" valign="top">
